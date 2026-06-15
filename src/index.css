@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* This is the v4 way to add your custom NGO brand colors */
+@theme {
+  --color-brand-primary: #EAB308;
+  --color-brand-secondary: #4A3B32;
+  --color-brand-accent: #F2CC8F;
+  --color-brand-sand: #F4F1DE;
+  --font-sans: "Outfit", sans-serif;
+}
+
+:root {
+  --wp--preset--color--black: #000;
+  --wp--preset--color--cyan-bluish-gray: #abb8c3;
+  --wp--preset--color--white: #fff;
+  --wp--preset--color--luminous-vivid-amber: #fcb900;
+}
+
+html, body {
+  overflow-x: clip;
+}
+
+html {
+  scroll-behavior: smooth;
+}
